@@ -1,0 +1,15 @@
+Score Report
+=============
+Total Entries: 10
+
+Score 1: 85
+Score 2: 92
+Score 3: 78
+Score 4: 95
+Score 5: 88
+Score 6: 73
+Score 7: 90
+
+=============
+Valid scores written: 7
+Invalid scores skipped: 3

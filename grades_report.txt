@@ -1,0 +1,28 @@
+========================================
+              GRADE REPORT
+========================================
+
+Summary Statistics:
+-------------------
+Total Students: 10
+Total Score: 852
+Average Score: 85.20
+Highest Score: 95
+Lowest Score: 73
+
+Individual Grades:
+-------------------
+Student 1: 85 (B)
+Student 2: 92 (A)
+Student 3: 78 (C)
+Student 4: 95 (A)
+Student 5: 88 (B)
+Student 6: 73 (C)
+Student 7: 90 (A)
+Student 8: 84 (B)
+Student 9: 76 (C)
+Student 10: 91 (A)
+
+========================================
+End of Report
+========================================

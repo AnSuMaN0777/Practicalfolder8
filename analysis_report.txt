@@ -1,0 +1,21 @@
+========================================
+          DATA ANALYSIS REPORT
+========================================
+
+Summary Statistics:
+-------------------
+Total Values: 5
+Sum: 315
+Average: 63.00
+Maximum: 91
+Minimum: 23
+
+Individual Values:
+-------------------
+Value 1: 45
+Value 2: 67
+Value 3: 89
+Value 4: 23
+Value 5: 91
+
+========================================

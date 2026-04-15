@@ -1,0 +1,11 @@
+Student Score Report
+====================
+
+Student 1: 85
+Student 2: 92
+Student 3: 78
+Student 4: 95
+Student 5: 88
+
+====================
+Total Students: 5

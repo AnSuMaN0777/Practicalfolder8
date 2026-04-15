@@ -1,0 +1,9 @@
+Data Report
+===========
+Total Values: 5
+
+Value 1: 20
+Value 2: 40
+Value 3: 60
+Value 4: 80
+Value 5: 100
